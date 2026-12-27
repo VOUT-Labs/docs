@@ -1,0 +1,14 @@
+/builders/overview /developers/integration 301
+/builders/payment-requests /developers/payment-links 301
+/builders /developers/integration 301
+/product /guide/ 301
+/product/* /guide/product/:splat 301
+/guides /guide/ 301
+/guides/* /guide/guides/:splat 301
+/rgb /guide/ 301
+/rgb/* /guide/rgb/:splat 301
+/lightning /guide/ 301
+/lightning/* /guide/lightning/:splat 301
+/guide/reference/status /guide/ 301
+/reference /guide/ 301
+/reference/* /guide/reference/:splat 301

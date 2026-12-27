@@ -1,0 +1,1 @@
+export default { overview: 'Two balances in one app', 'add-and-withdraw': 'Add funds and withdraw', 'pay-and-receive': 'Pay and receive', architecture: 'How VOUT Lightning works', 'rgb-channels': 'RGB in payment channels', 'settlement-and-recovery': 'Settlement and failure recovery' }

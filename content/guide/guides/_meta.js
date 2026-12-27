@@ -1,0 +1,1 @@
+export default { install: 'Get VOUT', 'first-wallet': 'Your first wallet', accounts: 'Accounts and imports', 'send-and-receive': 'Send and receive', backups: 'Back up and restore', fees: 'Balances and fees', troubleshooting: 'When a payment is pending' }
